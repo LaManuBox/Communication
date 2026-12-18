@@ -1,0 +1,50 @@
+%!Adobe-FontList 1.25
+%Locale:0x40c
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Poppins-Bold
+FamilyName:Poppins
+StyleName:Bold
+FullName:Poppins Bold
+MenuName:Poppins
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Users\fleur\Desktop\AfficheRouteLaManuBox\Document fonts\Poppins-Bold.ttf
+DataFormat:sfntData
+hasSVG:no
+hasCOLR:no
+VariableFontType:NonVariableFont
+FileLength:153944
+FileModTime:1760358116
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Poppins
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Poppins-Light
+FamilyName:Poppins
+StyleName:Light
+FullName:Poppins Light
+MenuName:Poppins Light
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Users\fleur\Desktop\AfficheRouteLaManuBox\Document fonts\Poppins-Light.ttf
+DataFormat:sfntData
+hasSVG:no
+hasCOLR:no
+VariableFontType:NonVariableFont
+FileLength:159892
+FileModTime:1760358151
+WeightClass:300
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Poppins Light
+NameArray:0,Win,16,Poppins
+%EndFont
+
